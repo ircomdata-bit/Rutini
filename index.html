@@ -188,6 +188,31 @@
   }
   .dash-card-new{ border-color:var(--blue-light); }
 
+  /* ---------- Tableros internacionales ---------- */
+  .intl{ margin-top:56px; }
+  .offer{
+    padding:18px 22px;
+    border-radius:14px;
+    background:var(--blue-dark);
+    color:var(--white);
+  }
+  .offer-title{ font-family:'Syne', sans-serif; font-weight:700; font-size:1.15rem; }
+  .offer p{ margin:6px 0 0; font-size:0.92rem; line-height:1.55; }
+  .tier-title{ font-size:1.05rem; font-weight:700; margin:28px 0 14px; }
+  .intl-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .intl .dash-icon{ color:var(--white); font-weight:700; font-size:0.95rem; }
+  .badge-trial{
+    display:inline-block;
+    margin-top:5px;
+    padding:2px 9px;
+    font-size:0.72rem;
+    font-weight:700;
+    color:var(--blue-dark);
+    background:var(--tag-bg);
+    border:1px solid var(--blue-light);
+    border-radius:100px;
+  }
+
   /* ---------- Tutoriales panel ---------- */
   .tut-panel{
     border:1px solid var(--border);
@@ -258,6 +283,7 @@
     .hero h1{ font-size:1.9rem; }
     .hero-dots{ width:280px; height:260px; right:-90px; top:-30px; opacity:0.25; }
     .grid-2{ grid-template-columns:1fr; gap:36px; }
+    .intl-grid{ grid-template-columns:minmax(0,1fr); }
     .dash-card{ flex-wrap:wrap; }
     .dash-cta{ margin-left:64px; }
   }
@@ -295,46 +321,13 @@
 
         <div class="dash-list">
 
-          <a class="dash-card dash-card-new" href="https://app.powerbi.com/links/kKpIC9-pXm?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+          <a class="dash-card" href="https://app.powerbi.com/links/kKpIC9-pXm?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
             <div class="dash-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="6" rx="1.5"></rect><rect x="7" y="10" width="14" height="6" rx="1.5"></rect><rect x="3" y="16" width="14" height="4" rx="1.5"></rect></svg>
             </div>
             <div class="dash-body">
-              <div class="dash-title">Estadísticas Consolidadas Sudamérica 2.0 <span class="badge-new">Nuevo</span></div>
-              <div class="dash-desc">Versión mejorada del reporte consolidado. Convive con el formato anterior durante octubre.</div>
-            </div>
-            <div class="dash-cta">Abrir dashboard</div>
-          </a>
-
-          <a class="dash-card" href="https://app.powerbi.com/links/L781nN8JDd?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
-            <div class="dash-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="6" rx="1.5"></rect><rect x="7" y="10" width="14" height="6" rx="1.5"></rect><rect x="3" y="16" width="14" height="4" rx="1.5"></rect></svg>
-            </div>
-            <div class="dash-body">
-              <div class="dash-title">Estadísticas Consolidadas Sudamérica <span style="font-weight:500;color:var(--muted);font-size:0.85em">(formato anterior)</span></div>
-              <div class="dash-desc">Exportaciones de vino por país, viña y período — vista consolidada del continente.</div>
-            </div>
-            <div class="dash-cta">Abrir dashboard</div>
-          </a>
-
-          <a class="dash-card" href="https://app.powerbi.com/links/EX-TLQ-3tV?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
-            <div class="dash-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.5"></ellipse><path d="M3.7 9.5h16.6M3.7 14.5h16.6"></path></svg>
-            </div>
-            <div class="dash-body">
-              <div class="dash-title">Estadísticas Mundiales</div>
-              <div class="dash-desc">Benchmark competitivo global: cómo se mueve el comercio mundial del vino.</div>
-            </div>
-            <div class="dash-cta">Abrir dashboard</div>
-          </a>
-
-          <a class="dash-card" href="https://app.powerbi.com/links/AZ_GhZOIxD?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
-            <div class="dash-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"></path><path d="M7.5 10.5 12 15l4.5-4.5"></path><rect x="4" y="17" width="16" height="4" rx="1.2"></rect></svg>
-            </div>
-            <div class="dash-body">
-              <div class="dash-title">Importaciones USA</div>
-              <div class="dash-desc">Detalle de importaciones a Estados Unidos, mercado foco para la marca.</div>
+              <div class="dash-title">Estadísticas Consolidadas Sudamérica 2.0</div>
+              <div class="dash-desc">Exportaciones de vino de Argentina, Chile y Uruguay por país, viña y período.</div>
             </div>
             <div class="dash-cta">Abrir dashboard</div>
           </a>
@@ -383,6 +376,130 @@
       </div>
 
     </div>
+
+    <!-- ============ TABLEROS INTERNACIONALES ============ -->
+    <section class="intl" aria-labelledby="intl-title">
+      <h2 class="col-title" id="intl-title">Tableros internacionales</h2>
+      <p class="col-desc">El mercado mundial y los principales países importadores, con novedades en versión de prueba.</p>
+
+      <div class="offer">
+        <div class="offer-title">Bonificados hasta el 15/01/2027</div>
+        <p>Usá todos los tableros internacionales sin costo hasta esa fecha. Si después te interesa seguir, armamos una cotización individual por tablero o una en bloque.</p>
+      </div>
+
+      <h3 class="tier-title">Básicos</h3>
+      <div class="intl-grid">
+
+          <a class="dash-card dash-card-new" href="https://app.powerbi.com/links/EX-TLQ-3tV?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.5"></ellipse><path d="M3.7 9.5h16.6M3.7 14.5h16.6"></path></svg>
+            </div>
+            <div class="dash-body">
+              <div class="dash-title">World Trade <span class="badge-new">Nuevo</span></div>
+              <div class="dash-desc">Estadísticas mundiales: benchmark competitivo global y cómo se mueve el comercio mundial del vino.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/AZ_GhZOIxD?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"></path><path d="M7.5 10.5 12 15l4.5-4.5"></path><rect x="4" y="17" width="16" height="4" rx="1.2"></rect></svg>
+            </div>
+            <div class="dash-body">
+              <div class="dash-title">USA Imports</div>
+              <div class="dash-desc">Detalle de importaciones a Estados Unidos, mercado foco para la marca.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/J9ibkxor3u?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">BR</div>
+            <div class="dash-body">
+              <div class="dash-title">Brasil</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen, estado y tipo, con precios.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/B6nkiaGbD9?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">CA</div>
+            <div class="dash-body">
+              <div class="dash-title">Canadá</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen, provincia y tipo.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/-RZi8-HlPn?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">CN</div>
+            <div class="dash-body">
+              <div class="dash-title">China</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen, provincia y tipo.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/QtAKYvlbM_?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">JP</div>
+            <div class="dash-body">
+              <div class="dash-title">Japón</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen, aduana y tipo, con precios minoristas.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/KUzrO5gtYI?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">NL</div>
+            <div class="dash-body">
+              <div class="dash-title">Países Bajos</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen y tipo, dentro y fuera de la UE.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/9KkyUJ4YFS?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">UK</div>
+            <div class="dash-body">
+              <div class="dash-title">Reino Unido</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por origen, puerto y tipo, con importadores.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+      </div>
+
+      <h3 class="tier-title">Premium</h3>
+      <div class="intl-grid">
+
+          <a class="dash-card" href="https://app.powerbi.com/links/se1LDn5USd?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">PE</div>
+            <div class="dash-body">
+              <div class="dash-title">Perú</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por importador, marca, variedad y origen.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+          <a class="dash-card" href="https://app.powerbi.com/links/4KxanJ6com?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
+            <div class="dash-icon" aria-hidden="true">MX</div>
+            <div class="dash-body">
+              <div class="dash-title">México</div>
+              <div class="badge-trial">Novedad · Versión de prueba</div>
+              <div class="dash-desc">Importaciones de vino por marca, variedad, agente y origen.</div>
+            </div>
+            <div class="dash-cta">Abrir dashboard</div>
+          </a>
+
+      </div>
+    </section>
+
   </div>
 </div>
 
