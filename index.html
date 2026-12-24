@@ -105,12 +105,6 @@
 
   /* ---------- Sections ---------- */
   .content{ padding:8px 0 64px; }
-  .grid-2{
-    display:grid;
-    grid-template-columns:1.6fr 1fr;
-    gap:40px;
-    align-items:start;
-  }
   .col-title{
     font-size:1.28rem;
     font-weight:700;
@@ -125,7 +119,6 @@
   }
 
   /* ---------- Dashboard cards ---------- */
-  .dash-list{ display:flex; flex-direction:column; gap:14px; }
   .dash-card{
     display:flex;
     align-items:center;
@@ -188,19 +181,28 @@
   }
   .dash-card-new{ border-color:var(--blue-light); }
 
-  /* ---------- Tableros internacionales ---------- */
-  .intl{ margin-top:56px; }
-  .offer{
-    padding:18px 22px;
-    border-radius:14px;
-    background:var(--blue-dark);
-    color:var(--white);
+  /* ---------- Bonificados ---------- */
+  .promo{
+    margin-top:24px;
+    padding:26px 24px 24px;
+    border:2px dashed var(--blue-light);
+    border-radius:18px;
+    background:var(--tag-bg);
   }
-  .offer-title{ font-family:'Syne', sans-serif; font-weight:700; font-size:1.15rem; }
-  .offer p{ margin:6px 0 0; font-size:0.92rem; line-height:1.55; }
-  .tier-title{ font-size:1.05rem; font-weight:700; margin:28px 0 14px; }
-  .intl-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
-  .intl .dash-icon{ color:var(--white); font-weight:700; font-size:0.95rem; }
+  .promo-head{ display:flex; align-items:center; gap:10px 14px; flex-wrap:wrap; }
+  .promo-head h3{ font-size:1.15rem; font-weight:700; }
+  .promo-tag{
+    padding:6px 14px;
+    font-size:0.86rem;
+    font-weight:700;
+    color:var(--white);
+    background:var(--blue-dark);
+    border-radius:100px;
+  }
+  .promo-desc{ margin:10px 0 0; font-size:0.92rem; line-height:1.55; color:var(--text); }
+  .tier-title{ margin:22px 0 12px; font-size:0.95rem; font-weight:700; color:var(--blue-dark); }
+  .promo-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .promo .dash-icon{ border-radius:50%; background:var(--blue); color:var(--white); font-weight:700; font-size:0.95rem; }
   .badge-trial{
     display:inline-block;
     margin-top:5px;
@@ -213,23 +215,18 @@
     border-radius:100px;
   }
 
-  /* ---------- Tutoriales panel ---------- */
-  .tut-panel{
-    border:1px solid var(--border);
-    border-radius:14px;
-    background:var(--bg);
-    padding:8px 22px 6px;
-  }
-  .tut-panel .col-title,
-  .tut-panel .col-desc{ padding-top:14px; }
+  /* ---------- Tutoriales ---------- */
+  .tutorials{ margin-top:56px; }
+  .tut-grid{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
   .tut-row{
     display:flex;
     align-items:center;
     gap:13px;
-    padding:15px 0;
-    border-top:1px solid var(--border);
+    padding:15px 18px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:var(--bg);
   }
-  .tut-row:first-of-type{ border-top:1px solid var(--border); }
   .tut-icon{
     flex:0 0 auto;
     width:30px;
@@ -282,12 +279,12 @@
     .hero{ padding:52px 0 40px; }
     .hero h1{ font-size:1.9rem; }
     .hero-dots{ width:280px; height:260px; right:-90px; top:-30px; opacity:0.25; }
-    .grid-2{ grid-template-columns:1fr; gap:36px; }
-    .intl-grid{ grid-template-columns:minmax(0,1fr); }
+    .promo-grid, .tut-grid{ grid-template-columns:minmax(0,1fr); }
     .dash-card{ flex-wrap:wrap; }
     .dash-cta{ margin-left:64px; }
   }
   @media (max-width:480px){
+    .promo{ padding:20px 14px 14px; }
     .dash-card{ padding:16px 16px; }
     .dash-cta{ margin-left:0; margin-top:8px; }
   }
@@ -312,14 +309,11 @@
 
 <div class="content">
   <div class="wrap">
-    <div class="grid-2">
 
-      <!-- ============ DASHBOARDS ============ -->
-      <div>
-        <h2 class="col-title">Dashboards</h2>
-        <p class="col-desc">Reportes interactivos en Power BI. Filtrá, cruzá y exportá los datos que necesites.</p>
-
-        <div class="dash-list">
+    <!-- ============ DASHBOARDS ============ -->
+    <section aria-labelledby="dash-title">
+      <h2 class="col-title" id="dash-title">Dashboards</h2>
+      <p class="col-desc">Reportes interactivos en Power BI. Filtrá, cruzá y exportá los datos que necesites.</p>
 
           <a class="dash-card" href="https://app.powerbi.com/links/kKpIC9-pXm?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
             <div class="dash-icon">
@@ -332,63 +326,16 @@
             <div class="dash-cta">Abrir dashboard</div>
           </a>
 
+      <!-- Bonificados -->
+      <div class="promo">
+        <div class="promo-head">
+          <h3>Tableros internacionales</h3>
+          <span class="promo-tag">Bonificados hasta el 15/01/2027</span>
         </div>
-      </div>
+        <p class="promo-desc">Usalos sin costo hasta esa fecha. Si después te interesa seguir, armamos una cotización individual por tablero o una en bloque.</p>
 
-      <!-- ============ TUTORIALES ============ -->
-      <div class="tut-panel">
-        <h2 class="col-title">Tutoriales</h2>
-        <p class="col-desc">Guías paso a paso para leer y aprovechar cada dashboard.</p>
-
-        <div class="tut-row">
-          <div class="tut-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
-          </div>
-          <a class="tut-link" href="https://sites.google.com/view/sudamericaex/home" target="_blank" rel="noopener">
-            Estadísticas Consolidadas Sudamérica
-            <span>Cómo leer el dashboard</span>
-          </a>
-          <span class="tut-arrow">→</span>
-        </div>
-
-        <div class="tut-row">
-          <div class="tut-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
-          </div>
-          <a class="tut-link" href="https://sites.google.com/view/wineworldtrade/home" target="_blank" rel="noopener">
-            Estadísticas Mundiales
-            <span>Cómo leer el dashboard</span>
-          </a>
-          <span class="tut-arrow">→</span>
-        </div>
-
-        <div class="tut-row">
-          <div class="tut-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
-          </div>
-          <a class="tut-link" href="https://sites.google.com/view/usawineimports/home" target="_blank" rel="noopener">
-            Importaciones USA
-            <span>Cómo leer el dashboard</span>
-          </a>
-          <span class="tut-arrow">→</span>
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- ============ TABLEROS INTERNACIONALES ============ -->
-    <section class="intl" aria-labelledby="intl-title">
-      <h2 class="col-title" id="intl-title">Tableros internacionales</h2>
-      <p class="col-desc">El mercado mundial y los principales países importadores, con novedades en versión de prueba.</p>
-
-      <div class="offer">
-        <div class="offer-title">Bonificados hasta el 15/01/2027</div>
-        <p>Usá todos los tableros internacionales sin costo hasta esa fecha. Si después te interesa seguir, armamos una cotización individual por tablero o una en bloque.</p>
-      </div>
-
-      <h3 class="tier-title">Básicos</h3>
-      <div class="intl-grid">
+        <h4 class="tier-title">Básicos</h4>
+        <div class="promo-grid">
 
           <a class="dash-card dash-card-new" href="https://app.powerbi.com/links/EX-TLQ-3tV?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
             <div class="dash-icon">
@@ -472,10 +419,10 @@
             <div class="dash-cta">Abrir dashboard</div>
           </a>
 
-      </div>
+        </div>
 
-      <h3 class="tier-title">Premium</h3>
-      <div class="intl-grid">
+        <h4 class="tier-title">Premium</h4>
+        <div class="promo-grid">
 
           <a class="dash-card" href="https://app.powerbi.com/links/se1LDn5USd?ctid=83c8323d-05cf-4755-8df0-cb4a35cb9b80&pbi_source=linkShare" target="_blank" rel="noopener">
             <div class="dash-icon" aria-hidden="true">PE</div>
@@ -496,6 +443,49 @@
             </div>
             <div class="dash-cta">Abrir dashboard</div>
           </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TUTORIALES ============ -->
+    <section class="tutorials" aria-labelledby="tut-title">
+      <h2 class="col-title" id="tut-title">Tutoriales</h2>
+      <p class="col-desc">Guías paso a paso para leer y aprovechar cada dashboard.</p>
+      <div class="tut-grid">
+
+        <div class="tut-row">
+          <div class="tut-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
+          </div>
+          <a class="tut-link" href="https://sites.google.com/view/sudamericaex/home" target="_blank" rel="noopener">
+            Estadísticas Consolidadas Sudamérica
+            <span>Cómo leer el dashboard</span>
+          </a>
+          <span class="tut-arrow">→</span>
+        </div>
+
+        <div class="tut-row">
+          <div class="tut-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
+          </div>
+          <a class="tut-link" href="https://sites.google.com/view/wineworldtrade/home" target="_blank" rel="noopener">
+            Estadísticas Mundiales
+            <span>Cómo leer el dashboard</span>
+          </a>
+          <span class="tut-arrow">→</span>
+        </div>
+
+        <div class="tut-row">
+          <div class="tut-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h9l3 3v13H6z"></path><path d="M15 4v3h3"></path><path d="M9 12h6M9 15.5h6"></path></svg>
+          </div>
+          <a class="tut-link" href="https://sites.google.com/view/usawineimports/home" target="_blank" rel="noopener">
+            Importaciones USA
+            <span>Cómo leer el dashboard</span>
+          </a>
+          <span class="tut-arrow">→</span>
+        </div>
 
       </div>
     </section>
